@@ -1,0 +1,79 @@
+@import "./styles/fonts.css";
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/* ============================
+    ECOMMERCE COLOR SYSTEM
+=============================== */
+:root {
+  --primary: #00D084;
+  --primary-foreground: #000000;
+
+  --background: #0A0A0A;
+  --foreground: #FFFFFF;
+
+  --topbar: #00D084;
+  --topbar-foreground: #FFFFFF;
+
+  --card: #FFFFFF;
+  --card-foreground: #000000;
+
+  --popover: #FFFFFF;
+  --popover-foreground: #000000;
+
+  --background-page: #FFFFFF;
+  --footer: #000000;
+
+  --border: #2D2D2D;
+  --input: #CCCCCC;
+  --ring: #00D084;
+
+  --success: #00BF71;
+  --danger: #EF3E3E;
+  --warning: #FAA815;
+
+  --radius: 0.5rem;
+}
+
+/* Mapeo para shadcn-ui */
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+}
+
+/* =============================
+   BASE STYLES
+=============================== */
+@layer base {
+  html {
+    font-family: "Poppins", sans-serif;
+  }
+
+  body {
+    background: var(--background-page);
+    color: var(--foreground);
+  }
+
+  .topbar {
+    background: var(--topbar);
+    color: var(--topbar-foreground);
+  }
+
+  footer {
+    background: var(--footer);
+    color: var(--foreground);
+  }
+}
